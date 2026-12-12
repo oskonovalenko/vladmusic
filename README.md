@@ -45,3 +45,9 @@ origin `*.claudeusercontent.com` / `claude.ai` и отвечает на Private 
 | GET | `/api/audio?id=` | прокси аудио с поддержкой Range для `<audio src>` |
 | GET/POST/DELETE | `/api/library/likes` | лайки (`DELETE ?id=`) |
 | CRUD | `/api/playlists`, `/api/playlists/{id}/tracks`, `/order` | общие плейлисты из разных площадок |
+
+---
+
+## Плеер отдельно
+
+`index.html` в корне репозитория — актуальный Resonance (один файл, без сборки): откройте его в браузере или через любой статический сервер. Для поиска по 4 площадкам запустите бэкенд (см. выше) и укажите его адрес в окне «Агрегатор». `ambient.mjs` — отдельный модуль динамических цветов фона.

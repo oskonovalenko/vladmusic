@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+.env
+backend/data/*.db*
+*.zip
+.DS_Store
